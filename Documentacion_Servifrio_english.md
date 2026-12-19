@@ -243,3 +243,25 @@ sequenceDiagram
 
 ---
 *Officially generated documentation for the Servifrio project.*
+
+
+---
+
+## 📸 9. Screenshots
+
+### Desktop (`pc_bp`)
+#### Login
+![Login Desktop](./assets/login_pc_bp.png)
+
+#### Roles & Permissions
+![Roles Desktop](./assets/roles_pc_bp.png)
+
+#### Time Management
+![Time Management Desktop](./assets/time_pc_bp.png)
+
+### Mobile (`mob_bp`)
+#### Staff Management (Workers)
+![Workers Mobile](./assets/workers_mob_bp.png)
+
+#### Services & Quotes
+![Services Mobile](./assets/services_mob_bp.png)

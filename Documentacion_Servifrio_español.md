@@ -243,3 +243,25 @@ sequenceDiagram
 
 ---
 *Documentación generada oficialmente para el proyecto Servifrio.*
+
+
+---
+
+## 📸 9. Capturas de Pantalla
+
+### Escritorio (`pc_bp`)
+#### Inicio de Sesión (Login)
+![Login Escritorio](./assets/login_pc_bp.png)
+
+#### Roles y Permisos
+![Roles Escritorio](./assets/roles_pc_bp.png)
+
+#### Gestión de Tiempo
+![Gestión de Tiempo Escritorio](./assets/time_pc_bp.png)
+
+### Móvil (`mob_bp`)
+#### Gestión de Personal (Trabajadores)
+![Trabajadores Móvil](./assets/workers_mob_bp.png)
+
+#### Servicios y Cotizaciones
+![Servicios Móvil](./assets/services_mob_bp.png)
